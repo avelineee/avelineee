@@ -1,115 +1,47 @@
-<!-- AVELINE VOLETA WARDANII | GITHUB PROFILE -->
+ <div align="center">
 
-<div align="center">
-
-# AVELINE VOLETA WARDANII
+# AVELINE VOLETA WARDANI
 
 ### FULL-STACK DEVELOPER
 
-*Building ideas into functional digital experiences.*
+Exploring, Learning, and Creating.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2800&pause=900&color=0284C7&center=true&vCenter=true&width=460&lines=Frontend+%2B+Backend+Development;Creating+Digital+Experiences;Learning+%2F+Building+%2F+Improving" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=6C91B5&center=true&vCenter=true&width=450&lines=Turning+ideas+into+code.;Learning%2C+building%2C+and+growing." />
 
-<br/>
 
-<img src="https://img.shields.io/badge/MALANG%2C%20INDONESIA-E6D5B8?style=flat-square&labelColor=102A43" />
-
-<br/><br/>
-
-<a href="https://github.com/avelineee">
-  <img src="https://img.shields.io/badge/-GitHub-102A43?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/aveline-voleta-wardani-6288453a6/">
-  <img src="https://img.shields.io/badge/-LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:avelinewardani08@gmail.com">
-  <img src="https://img.shields.io/badge/-Email-E6D5B8?style=for-the-badge&logo=gmail&logoColor=102A43" alt="Email" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/avelineee)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aveline-voleta-wardani-6288453a6/)
+[![Email](https://img.shields.io/badge/Email-D9BFA3?style=flat-square&logo=gmail&logoColor=white)](mailto:avelinewardani08@gmail.com)
 
 </div>
 
 ---
 
-<h3 align="center">01 · ABOUT ME</h3>
+### ABOUT ME
 
-<div align="center">
+Hi! I'm Aveline, a Software Engineering student who enjoys building digital products and exploring new technologies.
 
-Software Engineering Student with a main focus on **Full-Stack Development**.
+My main focus is **Full-Stack Development**, from creating user interfaces to developing backend systems and APIs.
 
-Exploring both frontend and backend development to build functional and meaningful digital experiences.
+### TECH STACK
 
-</div>
+**Frontend**
 
-<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" />
 
-<h3 align="center">02 · TECH STACK</h3>
+**Backend & Database**
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,java,mysql,postgres,supabase" />
 
-**FRONTEND**
+**Tools**
 
-<img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind&theme=light" alt="Frontend technologies" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 
-<br/>
 
-**BACKEND**
 
-<img src="https://skillicons.dev/icons?i=php,laravel,nestjs,nodejs,java&theme=light" alt="Backend technologies" />
-
-<br/>
-
-**DATABASE & TOOLS**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,git,github,vscode,postman&theme=light" alt="Database and tools" />
-
-</div>
-
-<br/>
-
-<h3 align="center">03 · SELECTED PROJECTS</h3>
-
-<div align="center">
-
-**JELORA**
-
-Local Destination Discovery · Malang Raya
-
-<br/><br/>
-
-**LARAVEL API**
-
-REST API · CRUD · Authentication · Backend Architecture
-
-<br/>
-
-<a href="https://github.com/avelineee/Pembelajaran_Hummatech">
-  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0284C7?style=flat-square&logo=github&logoColor=white" alt="View Laravel repository" />
-</a>
-
-<br/><br/>
-
-**EVENTORY**
-
-Event Discovery & Ticket Information · Project Concept
-
-</div>
-
-<br/>
-
-<h3 align="center">04 · GITHUB STATS</h3>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=avelineee&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0284C7&text_color=102A43&icon_color=38BDF8" height="160" alt="GitHub statistics" />
-
-</div>
-
-<br/>
 
 <div align="center">
 
 *Designed with curiosity. Built with code.*
-
-<sub>AVELINE.DEV · FULL-STACK DEVELOPMENT · 2026</sub>
 
 </div>
