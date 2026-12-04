@@ -1,204 +1,215 @@
-<!-- ═══════════════════════════════════════════════════════════════
-     AVELINE.DEV — PERSONAL DEVELOPMENT SYSTEM
-     Palette  : Sky #38BDF8 · Deep #0284C7 · Ice #E0F2FE · Cream #F5EFE6
-                Sand #E6D5B8 · Cloud #F8FAFC · Navy #102A43 · Slate #64748B
-     Edit tip : teks yang sering diubah ada di komentar "EDIT" tiap section
-════════════════════════════════════════════════════════════════ -->
+\<!-- ========================================= -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:E6D5B8&height=4&animation=fadeIn" width="100%" alt="" />
+\<!-- AVELINE VOLETA WARDANII | GITHUB PROFILE -->
 
-<!-- ═══════════════════════════════════════════════════════════════
-     00 — HERO
-     Layout 2 kolom: identitas (kiri) + panel status ala terminal (kanan)
-     EDIT: baris typing ada di parameter "lines=" (pisahkan dengan ;)
-════════════════════════════════════════════════════════════════ -->
+\<!-- ========================================= -->
 
-<table width="100%">
-  <tr>
-    <td width="56%" valign="middle">
+\<div align="center">
 
-<sub><code>AVELINE.DEV &nbsp;/&nbsp; PERSONAL DEVELOPMENT SYSTEM</code></sub>
+&#x20; \<!-- MAIN IDENTITY -->
 
-<h1>AVELINE<br />VOLETA WARDANII</h1>
+&#x20; \<h1>AVELINE VOLETA WARDANII\</h1>
 
-<a href="https://github.com/avelineee">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1600&color=0284C7&vCenter=true&width=420&height=36&lines=Full-Stack+Developer;Frontend+%26+Backend+Explorer;Building+Digital+Experiences;Learning.+Building.+Improving." alt="Typing animation: Full-Stack Developer, Frontend and Backend Explorer, Building Digital Experiences, Learning. Building. Improving." />
-</a>
+&#x20; \<h3>FULL-STACK DEVELOPER\</h3>
 
-<sub><i>From interface to infrastructure, building ideas into functional digital experiences.</i></sub>
+&#x20; \<p>
+&#x20;   \<i>Building ideas into functional digital experiences.\</i>
+&#x20; \</p>
 
-</td>
-    <td width="44%" valign="middle">
+\<img
+&#x20;src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Frontend+%2B+Backend+Development;Turning+Ideas+Into+Digital+Experiences;Learning+%2F+Building+%2F+Improving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=16\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=550\&lines=Frontend+%2B+Backend+Development;Turning+Ideas+Into+Digital+Experiences;Learning+%2F+Building+%2F+Improving)"
+&#x20;alt="Typing animation"
+/>
 
-<pre>
-<b>aveline@dev:~$</b> cat system.status
+&#x20; \<br/>
 
-STATUS    : ONLINE ●
-ROLE      : FULL-STACK DEVELOPER
-BASE      : MALANG, INDONESIA
-FOCUS     : FULL-STACK DEVELOPMENT
-LEARNING  : LARAVEL · BACKEND
+&#x20; \<img src="[https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-0284C7?style=flat-square](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-0284C7?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/LOCATION-MALANG%2C%20INDONESIA-E6D5B8?style=flat-square&labelColor=102A43](https://img.shields.io/badge/LOCATION-MALANG%2C%20INDONESIA-E6D5B8?style=flat-square\&labelColor=102A43)" />
 
-<b>aveline@dev:~$</b> _
-</pre>
+\<br/>\<br/>
 
-</td>
-  </tr>
-</table>
+&#x20; \<a href="[https://github.com/avelineee](https://github.com/avelineee)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-avelineee-102A43?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-avelineee-102A43?style=flat-square\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/aveline-voleta-wardani-6288453a6/](https://www.linkedin.com/in/aveline-voleta-wardani-6288453a6/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=flat-square\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:avelinewardani08\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-F5EFE6?style=flat-square&logo=gmail&logoColor=102A43](https://img.shields.io/badge/Email-Contact-F5EFE6?style=flat-square\&logo=gmail\&logoColor=102A43)" />
+&#x20; \</a>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     01 — IDENTITY (ABOUT)
-     EDIT: paragraf di kiri, panel profil di kanan
-════════════════════════════════════════════════════════════════ -->
+\</div>
 
-<h3><code>01 / IDENTITY</code></h3>
+\<br/>
 
-<table width="100%">
-  <tr>
-    <td width="56%" valign="top">
+\<!-- ========================================= -->
 
-I'm a full-stack developer who likes following an idea all the way through: the interface someone clicks, the API behind it, and the database underneath.
+\<!-- ABOUT -->
 
-Right now I'm strengthening my backend foundations (Laravel, API design, and database management) while continuing to explore the full stack. The goal stays the same: applications that are functional, well-structured, and easy to use.
+\<!-- ========================================= -->
 
-</td>
-    <td width="44%" valign="top">
+\<h2 align="center">01 / ABOUT ME\</h2>
 
-<pre>
-<b>profile.json</b>
+\<div align="center">
 
-name      : Aveline Voleta Wardanii
-role      : Full-Stack Developer
-studying  : Software Engineering (RPL)
-school    : SMK Telkom Malang
-location  : Malang, Indonesia
-</pre>
+&#x20; \<p>
+&#x20;   I'm a Software Engineering student who enjoys exploring
+&#x20;   how digital products come together — from designing
+&#x20;   interactive interfaces to developing the systems behind them.
+&#x20; \</p>
 
-</td>
-  </tr>
-</table>
+&#x20; \<p>
+&#x20;   My journey started with \<b>Full-Stack Development\</b>,
+&#x20;   and I'm continuously expanding my knowledge across
+&#x20;   frontend, backend, databases, and application architecture.
+&#x20; \</p>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     02 — STACK
-     Icon dari skillicons.dev. EDIT: ganti isi "?i=" (pisahkan dengan koma)
-     Daftar nama icon: https://skillicons.dev
-════════════════════════════════════════════════════════════════ -->
+&#x20; \<p>
+&#x20;   Currently exploring \<b>Laravel, REST API Development,
+&#x20;   and Backend Architecture\</b>.
+&#x20; \</p>
 
-<h3><code>02 / STACK</code></h3>
+\</div>
 
-<table width="100%">
-  <tr>
-    <td width="22%" valign="middle"><code>BACKEND</code></td>
-    <td valign="middle"><img src="https://skillicons.dev/icons?i=php,laravel,java,nestjs,nodejs&theme=light" alt="PHP, Laravel, Java, NestJS, Node.js" height="44" /></td>
-  </tr>
-  <tr>
-    <td valign="middle"><code>FRONTEND</code></td>
-    <td valign="middle"><img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind&theme=light" alt="JavaScript, React, Next.js, Tailwind CSS" height="44" /></td>
-  </tr>
-  <tr>
-    <td valign="middle"><code>DATABASE</code></td>
-    <td valign="middle"><img src="https://skillicons.dev/icons?i=mysql,postgres&theme=light" alt="MySQL, PostgreSQL" height="44" /></td>
-  </tr>
-  <tr>
-    <td valign="middle"><code>TOOLS</code></td>
-    <td valign="middle"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=light" alt="Git, GitHub, Visual Studio Code, Postman" height="44" /></td>
-  </tr>
-</table>
+\<br/>
 
-<!-- ═══════════════════════════════════════════════════════════════
-     03 — PROJECTS
-     Hanya proyek yang sudah dikonfirmasi. Tautan hanya untuk URL yang valid.
-     EDIT: salin satu <tr> untuk menambah proyek baru
-════════════════════════════════════════════════════════════════ -->
+\<!-- ========================================= -->
 
-<h3><code>03 / PROJECTS</code></h3>
+\<!-- TECH STACK -->
 
-<table width="100%">
-  <tr>
-    <td width="8%" align="center" valign="top"><code><b>01</b></code></td>
-    <td width="62%" valign="top">
-      <b>Jelora</b> &nbsp;<sub>· Backend Development</sub><br />
-      <sub>A local destination discovery application focused on the Malang Raya area.</sub><br />
-      <sub><code>type: backend project</code></sub>
-    </td>
-    <td width="30%" valign="middle"><img src="https://skillicons.dev/icons?i=nestjs,prisma,postgres,supabase&theme=light" alt="NestJS, Prisma, PostgreSQL, Supabase" height="36" /></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><code><b>02</b></code></td>
-    <td valign="top">
-      <b>Laravel API Learning</b> &nbsp;<sub>· Learning Repository</sub><br />
-      <sub>Documents my Laravel and backend journey: REST API, CRUD, database relationships, JWT authentication, API architecture, and service and repository patterns.</sub><br />
-      <sub><code>type: learning repository</code> &nbsp;·&nbsp; <a href="https://github.com/avelineee/Pembelajaran_Hummatech">view repository →</a></sub>
-    </td>
-    <td valign="middle"><img src="https://skillicons.dev/icons?i=laravel,php&theme=light" alt="Laravel, PHP" height="36" /></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><code><b>03</b></code></td>
-    <td valign="top">
-      <b>Eventory</b> &nbsp;<sub>· Project Concept</sub><br />
-      <sub>An event information and ticket discovery platform concept, focused on finding events in East Java.</sub><br />
-      <sub><code>type: concept, in planning</code></sub>
-    </td>
-    <td valign="middle"><sub><code>stack: to be decided</code></sub></td>
-  </tr>
-</table>
+\<!-- ========================================= -->
 
-<!-- ═══════════════════════════════════════════════════════════════
-     04 — STATISTICS
-     Warna: bg F8FAFC · title 0284C7 · text 102A43 · icon 38BDF8
-     Jika layanan sedang down, teks alt di bawah akan tampil sebagai pengganti
-════════════════════════════════════════════════════════════════ -->
+\<h2 align="center">02 / TECHNOLOGY STACK\</h2>
 
-<h3><code>04 / STATISTICS</code></h3>
+\<div align="center">
 
-<div align="center">
+&#x20; \<h4>BACKEND\</h4>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=avelineee&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0284C7&text_color=102A43&icon_color=38BDF8&include_all_commits=true" alt="GitHub statistics for avelineee" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avelineee&layout=compact&langs_count=6&hide_border=true&bg_color=F8FAFC&title_color=0284C7&text_color=102A43" alt="Most used languages of avelineee" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,java,nestjs,nodejs&theme=light](https://skillicons.dev/icons?i=php,laravel,java,nestjs,nodejs\&theme=light)" />
 
-<br />
+\<br/>\<br/>
 
-<img width="64%" src="https://streak-stats.demolab.com/?user=avelineee&hide_border=true&background=F8FAFC&ring=38BDF8&fire=0284C7&currStreakNum=102A43&sideNums=102A43&currStreakLabel=0284C7&sideLabels=64748B&dates=64748B" alt="Contribution streak of avelineee" />
+&#x20; \<h4>FRONTEND\</h4>
 
-</div>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,react,nextjs,tailwind&theme=light](https://skillicons.dev/icons?i=js,react,nextjs,tailwind\&theme=light)" />
 
-<!-- ═══════════════════════════════════════════════════════════════
-     05 — CONNECT
-     EDIT: ubah URL di href untuk mengganti tautan
-════════════════════════════════════════════════════════════════ -->
+\<br/>\<br/>
 
-<h3><code>05 / CONNECT</code></h3>
+&#x20; \<h4>DATABASE\</h4>
 
-<table width="100%">
-  <tr>
-    <td width="33%" align="center">
-      <a href="https://github.com/avelineee"><img src="https://skillicons.dev/icons?i=github&theme=light" alt="GitHub" height="34" /></a><br />
-      <sub><a href="https://github.com/avelineee">github.com/avelineee</a></sub>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://www.linkedin.com/in/aveline-voleta-wardani-6288453a6/"><img src="https://skillicons.dev/icons?i=linkedin&theme=light" alt="LinkedIn" height="34" /></a><br />
-      <sub><a href="https://www.linkedin.com/in/aveline-voleta-wardani-6288453a6/">LinkedIn</a></sub>
-    </td>
-    <td width="33%" align="center">
-      <a href="mailto:avelinewardani08@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=light" alt="Email" height="34" /></a><br />
-      <sub><a href="mailto:avelinewardani08@gmail.com">avelinewardani08@gmail.com</a></sub>
-    </td>
-  </tr>
-</table>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=light](https://skillicons.dev/icons?i=mysql,postgres,supabase\&theme=light)" />
 
-<!-- ═══════════════════════════════════════════════════════════════
-     06 — FOOTER
-     EDIT: ganti kalimat penutup di dalam tanda kutip
-════════════════════════════════════════════════════════════════ -->
+\<br/>\<br/>
 
-<div align="center">
+&#x20; \<h4>TOOLS\</h4>
 
-<br />
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman&theme=light](https://skillicons.dev/icons?i=git,github,vscode,postman\&theme=light)" />
 
-<sub><code>aveline@dev:~$ echo "Designed with curiosity. Built with code."</code></sub>
+\</div>
 
-<br /><br />
+\<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E6D5B8,100:38BDF8&height=4&animation=fadeIn" width="100%" alt="" />
+\<!-- ========================================= -->
 
-</div>
+\<!-- PROJECTS -->
+
+\<!-- ========================================= -->
+
+\<h2 align="center">03 / SELECTED PROJECTS\</h2>
+
+\<div align="center">
+
+&#x20; \<p>\<b>01 — JELORA\</b>\</p>
+
+&#x20; \<p>
+&#x20;   A local destination discovery application focused on
+&#x20;   the Malang Raya area.
+&#x20; \</p>
+
+&#x20; \<img src="[https://skillicons.dev/icons?i=nestjs,prisma,postgres,supabase&theme=light](https://skillicons.dev/icons?i=nestjs,prisma,postgres,supabase\&theme=light)" />
+
+\<br/>\<br/>
+
+&#x20; \<p>\<b>02 — LARAVEL API LEARNING\</b>\</p>
+
+&#x20; \<p>     A development repository documenting my journey     in Laravel, REST APIs, authentication, and backend architecture.   \</p>
+
+&#x20; \<a href="[https://github.com/avelineee/Pembelajaran_Hummatech](https://github.com/avelineee/Pembelajaran_Hummatech)">     \<img src="[https://img.shields.io/badge/EXPLORE_REPOSITORY-0284C7?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_REPOSITORY-0284C7?style=flat-square\&logo=github\&logoColor=white)" />   \</a>
+
+\<br/>\<br/>
+
+&#x20; \<p>\<b>03 — EVENTORY\</b>\</p>
+
+&#x20; \<p>     An event discovery and ticket information platform concept     focused on East Java.   \</p>
+
+&#x20; \<img src="[https://img.shields.io/badge/PROJECT_STATUS-CONCEPT-E6D5B8?style=flat-square&labelColor=102A43](https://img.shields.io/badge/PROJECT_STATUS-CONCEPT-E6D5B8?style=flat-square\&labelColor=102A43)" />
+
+\</div>
+
+\<br/>
+
+\<!-- ========================================= -->
+
+\<!-- GITHUB ANALYTICS -->
+
+\<!-- ========================================= -->
+
+\<h2 align="center">04 / GITHUB ANALYTICS\</h2>
+
+\<div align="center">
+
+\<img  height="165"  src="[https://github-readme-stats.vercel.app/api?username=avelineee&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0284C7&text_color=102A43&icon_color=38BDF8](https://github-readme-stats.vercel.app/api?username=avelineee\&show_icons=true\&hide_border=true\&bg_color=F8FAFC\&title_color=0284C7\&text_color=102A43\&icon_color=38BDF8)"  alt="GitHub statistics" />
+
+\<img  height="165"  src="[https://github-readme-stats.vercel.app/api/top-langs/?username=avelineee&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=0284C7&text_color=102A43](https://github-readme-stats.vercel.app/api/top-langs/?username=avelineee\&layout=compact\&hide_border=true\&bg_color=F8FAFC\&title_color=0284C7\&text_color=102A43)"  alt="Top languages" />
+
+\<br/>\<br/>
+
+\<img  src="[https://streak-stats.demolab.com?user=avelineee&hide_border=true&background=F8FAFC&ring=0284C7&fire=38BDF8&currStreakLabel=102A43&sideLabels=102A43&currStreakNum=0284C7&sideNums=0284C7&dates=64748B](https://streak-stats.demolab.com?user=avelineee\&hide_border=true\&background=F8FAFC\&ring=0284C7\&fire=38BDF8\&currStreakLabel=102A43\&sideLabels=102A43\&currStreakNum=0284C7\&sideNums=0284C7\&dates=64748B)"  alt="GitHub contribution streak" />
+
+\</div>
+
+\<br/>
+
+\<!-- ========================================= -->
+
+\<!-- CONTACT -->
+
+\<!-- ========================================= -->
+
+\<h2 align="center">05 / LET'S CONNECT\</h2>
+
+\<div align="center">
+
+&#x20; \<p>     Interested in technology, collaboration,     or sharing ideas? Let's connect.   \</p>
+
+&#x20; \<a href="mailto\:avelinewardani08\@gmail.com">     \<img src="[https://img.shields.io/badge/EMAIL-0284C7?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-0284C7?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>
+
+&#x20; \<a href="[https://www.linkedin.com/in/aveline-voleta-wardani-6288453a6/](https://www.linkedin.com/in/aveline-voleta-wardani-6288453a6/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-102A43?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-102A43?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+
+&#x20; \<a href="[https://github.com/avelineee](https://github.com/avelineee)">
+&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-E6D5B8?style=for-the-badge&logo=github&logoColor=102A43](https://img.shields.io/badge/GITHUB-E6D5B8?style=for-the-badge\&logo=github\&logoColor=102A43)" />
+&#x20; \</a>
+
+\</div>
+
+\<br/>
+
+\<!-- ========================================= -->
+
+\<!-- FOOTER -->
+
+\<!-- ========================================= -->
+
+\<div align="center">
+
+&#x20; \<br/>
+
+&#x20; \<p>\<i>Designed with curiosity. Built with code.\</i>\</p>
+
+&#x20; \<p>
+&#x20;   \<sub>AVELINE.DEV · FULL-STACK DEVELOPMENT · 2026\</sub>
+&#x20; \</p>
+
+\</div>
