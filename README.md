@@ -1,109 +1,172 @@
-<!-- ───────────── HEADER ───────────── -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F4C2C2,100:B784A7&height=140&section=header&animation=fadeIn" width="100%" alt="" />
+<!-- ═══════════════════════════════════════════════
+     SECTION 01 — HERO / IDENTITY
+     Edit: teks typing ada di parameter "lines=" (pisahkan dengan ;)
+     Kecepatan: "duration" (ms per baris), jeda: "pause" (ms)
+════════════════════════════════════════════════ -->
 
 <div align="center">
 
+<br />
+
 <a href="https://github.com/avelineee">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=30&duration=3500&pause=1800&color=B784A7&center=true&vCenter=true&width=640&height=60&lines=Aveline+Voleta+Wardanii;Fullstack+%C2%B7+Backend+%C2%B7+Frontend+Developer;Digital+Marketing+%26+Business+Ideas;Exploring%2C+learning%2C+and+creating" alt="Aveline Voleta Wardanii — typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3200&pause=1500&color=0284C7&center=true&vCenter=true&width=640&height=50&lines=Aveline+Voleta+Wardanii;Software+Engineering+Enthusiast;Backend+Developer+%7C+Frontend+Developer;Fullstack+Developer+in+Progress;Exploring%2C+Learning%2C+and+Creating." alt="Aveline Voleta Wardanii — Software Engineering Enthusiast" />
 </a>
 
-<sub>✦ &nbsp; Indonesia &nbsp; ✦ &nbsp; Open to collaboration &nbsp; ✦</sub>
+<br />
+
+<sub><i>"Exploring, Learning, and Creating."</i></sub>
+
+<br /><br />
+
+<!-- Garis gradasi tipis (sky blue → sand beige). Ubah warna di "color=" -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,100:E6D5B8&height=3&animation=fadeIn" width="40%" alt="" />
 
 </div>
 
-<br />
+<!-- Mini terminal identity. Edit baris teks di dalam blok kode -->
+
+```text
+aveline@system:~$ whoami
+> Software Engineering Enthusiast
+> Building ideas through code
+[SYSTEM ONLINE] ●
+```
 
 ---
 
-### About
+<!-- ═══════════════════════════════════════════════
+     SECTION 02 — ABOUT
+     Maksimal 2–3 baris
+════════════════════════════════════════════════ -->
 
-I build digital products from both sides of the screen: the interface people see and the logic that keeps it running. Alongside development, I'm drawn to marketing and business thinking, because good products deserve to be found and to make sense as ideas.
+<h3 align="center">02 &nbsp;/&nbsp; About</h3>
 
-I'm happiest where design, code, and strategy meet.
-
-<br />
-
-**Currently focused on**
-
-- Full-stack web applications with a clean, considered UI
-- Scalable backend architecture and API design
-- Turning business ideas into working, well-presented products
-
-<br />
+<p align="center">
+  Software engineering enthusiast who enjoys building across backend and frontend.<br />
+  Curious about how technology and business ideas can shape each other,<br />
+  and always exploring something new to learn and create.
+</p>
 
 ---
 
-### Tech Stack
+<!-- ═══════════════════════════════════════════════
+     SECTION 03 — TECH STACK
+     Icon dari skillicons.dev. Ganti daftar di "?i=" (pisahkan dengan koma)
+     Daftar nama icon: https://skillicons.dev
+════════════════════════════════════════════════ -->
 
-| | |
-|:--|:--|
-| **Languages** | TypeScript · JavaScript · PHP · Java |
-| **Frontend** | React · Next.js · Tailwind CSS |
-| **Backend** | NestJS · Laravel |
-| **Design** | Figma · Canva |
+<h3 align="center">03 &nbsp;/&nbsp; Tech Stack</h3>
 
-<br />
+<div align="center">
+
+<sub><b>BACKEND</b></sub><br />
+<img src="https://skillicons.dev/icons?i=php,laravel,java,nestjs&theme=light" alt="PHP, Laravel, Java, NestJS" />
+
+<br /><br />
+
+<sub><b>FRONTEND</b></sub><br />
+<img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind&theme=light" alt="JavaScript, React, Next.js, Tailwind CSS" />
+
+<br /><br />
+
+<sub><b>DATABASE</b></sub><br />
+<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=light" alt="MySQL, PostgreSQL" />
+
+<br /><br />
+
+<sub><b>DEVELOPMENT TOOLS</b></sub><br />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=light" alt="Git, GitHub, Visual Studio Code, Postman" />
+
+</div>
 
 ---
 
-### Selected Work
+<!-- ═══════════════════════════════════════════════
+     SECTION 04 — FEATURED PROJECTS
+     Saat ini belum ada proyek yang diisi, jadi yang tampil hanya tautan ke repositori.
+     Untuk menambah proyek: hapus tanda komentar pada template di bawah,
+     lalu ganti semua teks dalam [KURUNG SIKU] dengan data proyek aslimu
+     (maksimal 3 kolom). Jangan isi link yang belum ada.
+════════════════════════════════════════════════ -->
 
-<!-- Ganti dengan proyek aslimu. Pertahankan format: masalah → solusi → stack. -->
+<h3 align="center">04 &nbsp;/&nbsp; Featured Projects</h3>
 
-<table>
+<p align="center">
+  <sub>Projects are being documented and will be featured here.</sub><br />
+  <a href="https://github.com/avelineee?tab=repositories"><sub>Browse repositories →</sub></a>
+</p>
+
+<!-- TEMPLATE PROYEK (hapus tanda komentar untuk mengaktifkan)
+
+<table align="center">
   <tr>
     <td width="33%" valign="top">
-      <b>Project One</b><br />
-      <sub><i>Problem —</i> satu kalimat tentang masalah yang ingin diselesaikan.</sub><br />
-      <sub><i>Solution —</i> satu kalimat tentang pendekatan dan hasilnya.</sub><br /><br />
-      <sub><code>Next.js</code> <code>Tailwind CSS</code></sub><br />
-      <a href="https://github.com/avelineee/project-one"><sub>View repository →</sub></a>
+      <b>[NAMA PROYEK]</b><br />
+      <sub>[KATEGORI, mis. Web App]</sub><br /><br />
+      <sub>[DESKRIPSI 1–2 KALIMAT]</sub><br /><br />
+      <sub><code>[TECH 1]</code> <code>[TECH 2]</code></sub><br />
+      <a href="[URL REPOSITORY]"><sub>View repository →</sub></a>
     </td>
     <td width="33%" valign="top">
-      <b>Project Two</b><br />
-      <sub><i>Problem —</i> satu kalimat tentang masalah yang ingin diselesaikan.</sub><br />
-      <sub><i>Solution —</i> satu kalimat tentang pendekatan dan hasilnya.</sub><br /><br />
-      <sub><code>NestJS</code> <code>TypeScript</code></sub><br />
-      <a href="https://github.com/avelineee/project-two"><sub>View repository →</sub></a>
+      salin blok kolom di atas untuk proyek kedua
     </td>
     <td width="33%" valign="top">
-      <b>Project Three</b><br />
-      <sub><i>Problem —</i> satu kalimat tentang masalah yang ingin diselesaikan.</sub><br />
-      <sub><i>Solution —</i> satu kalimat tentang pendekatan dan hasilnya.</sub><br /><br />
-      <sub><code>Laravel</code> <code>PHP</code></sub><br />
-      <a href="https://github.com/avelineee/project-three"><sub>View repository →</sub></a>
+      salin blok kolom di atas untuk proyek ketiga
     </td>
   </tr>
 </table>
 
-<br />
+-->
 
 ---
 
-### GitHub at a Glance
+<!-- ═══════════════════════════════════════════════
+     SECTION 05 — GITHUB STATISTICS
+     Warna: bg_color=F8FAFC | title_color=0284C7 | text_color=102A43 | icon_color=38BDF8
+     Username sudah diatur ke avelineee. Lebar diatur lewat atribut width (%)
+════════════════════════════════════════════════ -->
+
+<h3 align="center">05 &nbsp;/&nbsp; GitHub Statistics</h3>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=avelineee&show_icons=true&hide_border=true&bg_color=00000000&title_color=B784A7&text_color=8E7C93&icon_color=D8A7B1&include_all_commits=true&hide_rank=false" alt="GitHub stats" />
-&nbsp;&nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avelineee&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=B784A7&text_color=8E7C93" alt="Top languages" />
-
-</div>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=avelineee&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=0284C7&text_color=102A43&icon_color=38BDF8&include_all_commits=true" alt="GitHub stats of avelineee" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avelineee&layout=compact&langs_count=6&hide_border=true&bg_color=F8FAFC&title_color=0284C7&text_color=102A43" alt="Top languages of avelineee" />
 
 <br />
+
+<img width="64%" src="https://streak-stats.demolab.com/?user=avelineee&hide_border=true&background=F8FAFC&ring=38BDF8&fire=0284C7&currStreakNum=102A43&sideNums=102A43&currStreakLabel=0284C7&sideLabels=64748B&dates=64748B" alt="GitHub streak of avelineee" />
+
+</div>
 
 ---
 
-### Let's Connect
+<!-- ═══════════════════════════════════════════════
+     SECTION 06 — CONTACT
+     Badge flat-square minimalis (biru + krem). Ganti URL di href untuk mengubah tautan
+════════════════════════════════════════════════ -->
+
+<h3 align="center">06 &nbsp;/&nbsp; Contact</h3>
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/aveline-voleta-wardani-6288453a6/) &nbsp;·&nbsp; [Email](mailto:avelinewardani08@gmail.com) <!-- &nbsp;·&nbsp; [Website](https://alamat-websitemu.com) -->
-
-<br />
-
-<sub><i>exploring, learning, and creating.</i></sub>
+<a href="mailto:avelinewardani08@gmail.com"><img src="https://img.shields.io/badge/Email-0284C7?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/avelineee"><img src="https://img.shields.io/badge/GitHub-38BDF8?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/aveline-voleta-wardani-6288453a6/"><img src="https://img.shields.io/badge/LinkedIn-E6D5B8?style=flat-square&logo=linkedin&logoColor=102A43" alt="LinkedIn" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B784A7,100:F4C2C2&height=100&section=footer" width="100%" alt="" />
+---
+
+<!-- ═══════════════════════════════════════════════
+     SECTION 07 — FOOTER
+     Wave animasi sky blue → warm cream. Ubah warna di "color=", tinggi di "height="
+════════════════════════════════════════════════ -->
+
+<div align="center">
+
+<sub><i>"Exploring, Learning, and Creating."</i></sub>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:F5EFE6&height=110&section=footer&animation=fadeIn" width="100%" alt="" />
